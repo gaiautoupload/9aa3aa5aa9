@@ -2,11 +2,11 @@
   "version": "9359-reserve-v3",
   "created": "2026-09-26",
   "as_of": "2026-12-31",
-  "generated_at": "2027-01-01T18:45:33",
+  "generated_at": "2027-01-01T19:00:53",
   "transfer_registry": {
     "mode": "live",
-    "checked_at": "2027-01-01T18:45:02",
-    "cache_updated_at": "2027-01-01T18:45:02",
+    "checked_at": "2027-01-01T19:00:02",
+    "cache_updated_at": "2027-01-01T19:00:02",
     "warning": ""
   },
   "historical": {
